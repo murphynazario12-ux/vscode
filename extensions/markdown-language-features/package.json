@@ -2310,7 +2310,7 @@
     "@vscode/web-editors": "^0.0.2-150",
     "dompurify": "^3.5.0",
     "highlight.js": "^11.8.0",
-    "katex": "^0.16.47",
+    "katex": "^0.18.2",
     "markdown-it": "^14.3.3",
     "morphdom": "^2.7.7",
     "picomatch": "^2.3.2",
@@ -2334,7 +2334,7 @@
     "lodash.throttle": "^4.1.1",
     "playwright": "^1.61.1",
     "vscode-markdown-languageservice": "0.5.0",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   },
   "repository": {
     "type": "git",
